@@ -1,0 +1,11 @@
+id,url,expected_levels,description
+U01,https://www.google.com,Low,Well-known official site
+U02,https://www.wikipedia.org/wiki/Computer_security,Low,Normal article
+U03,https://www.sbi.co.in/login,Low,Official login page
+U04,https://github.com/login,Low,Official login page
+U05,http://192.0.2.45/paypal/secure-login,Critical,IP address with brand and bait words
+U06,https://www.amazon.in@203.0.113.9/claim-reward,Critical,'@' trick
+U07,https://www.paypal.com.account-check.example/login,Critical|High,Official domain hidden inside another
+U08,http://sbi-kyc-verify.example.xyz/login.php,Critical|High,Brand plus bait on risky ending
+U09,http://paypa1-secure.example.xyz/verify,Critical|High,Look-alike spelling and risky ending
+U10,http://3232235777/login,Critical|High,Disguised numeric address

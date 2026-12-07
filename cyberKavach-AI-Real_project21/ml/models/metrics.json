@@ -1,0 +1,54 @@
+{
+  "trained_at": "2026-12-07T12:30:00+00:00",
+  "sklearn_version": "1.9.1",
+  "synthetic_data": true,
+  "evaluation": "5-fold grouped cross-validation",
+  "url": {
+    "rows": 3000,
+    "selected": "Random Forest",
+    "candidates": {
+      "Random Forest": {
+        "precision": 0.9855,
+        "recall": 0.9953,
+        "f1": 0.9904,
+        "accuracy": 0.9903,
+        "false_positives": 22,
+        "false_negatives": 7
+      },
+      "Logistic Regression": {
+        "precision": 0.9821,
+        "recall": 0.9853,
+        "f1": 0.9837,
+        "accuracy": 0.9837,
+        "false_positives": 27,
+        "false_negatives": 22
+      }
+    }
+  },
+  "message": {
+    "rows": 1170,
+    "selected": "Logistic Regression",
+    "candidates": {
+      "Logistic Regression": {
+        "precision": 0.8544,
+        "recall": 0.7258,
+        "f1": 0.7849,
+        "macro_f1_categories": 0.4809,
+        "accuracy": 0.747,
+        "category_accuracy": 0.5667,
+        "false_positives": 92,
+        "false_negatives": 204
+      },
+      "Random Forest": {
+        "precision": 0.9634,
+        "recall": 0.4597,
+        "f1": 0.6224,
+        "macro_f1_categories": 0.3897,
+        "accuracy": 0.6453,
+        "category_accuracy": 0.5547,
+        "false_positives": 13,
+        "false_negatives": 402
+      }
+    }
+  }
+}

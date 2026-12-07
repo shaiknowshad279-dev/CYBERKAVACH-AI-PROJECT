@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-950: #04070f;
+  --color-navy-900: #070d1d;
+  --color-navy-850: #0b1428;
+  --color-navy-800: #101b3a;
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+}
+
+html { scroll-behavior: smooth; color-scheme: dark; }
+
+body {
+  min-height: 100vh;
+  background-color: var(--color-navy-950);
+  background-image:
+    radial-gradient(55rem 32rem at 12% -8%, rgb(29 78 216 / 0.16), transparent 60%),
+    radial-gradient(45rem 28rem at 105% 8%, rgb(6 182 212 / 0.10), transparent 60%),
+    linear-gradient(rgb(148 163 184 / 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(148 163 184 / 0.035) 1px, transparent 1px);
+  background-size: auto, auto, 44px 44px, 44px 44px;
+  color: #e6ebf4;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  letter-spacing: 0.006em;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* User preference: all site text is bold. */
+* { font-weight: 700 !important; }
+
+/* ---------- Surfaces ---------- */
+
+@utility glass {
+  background: linear-gradient(160deg, rgb(21 32 62 / 0.72), rgb(9 15 33 / 0.72));
+  border: 1px solid rgb(125 211 252 / 0.10);
+  border-radius: 1rem;
+  box-shadow: 0 24px 50px -30px rgb(0 0 0 / 0.9), inset 0 1px 0 rgb(255 255 255 / 0.04);
+  backdrop-filter: blur(16px);
+}
+
+@utility glass-soft {
+  background: rgb(13 20 40 / 0.55);
+  border: 1px solid rgb(125 211 252 / 0.08);
+  border-radius: 0.875rem;
+  backdrop-filter: blur(10px);
+}
+
+/* ---------- Inputs ---------- */
+
+@utility field {
+  width: 100%;
+  border-radius: 0.75rem;
+  border: 1px solid rgb(125 211 252 / 0.16);
+  background: rgb(5 10 24 / 0.75);
+  padding: 0.7rem 1rem;
+  color: #e6ebf4;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  &:focus { border-color: rgb(34 211 238 / 0.7); box-shadow: 0 0 0 3px rgb(34 211 238 / 0.14); }
+  &::placeholder { color: rgb(100 116 139); }
+}
+
+/* ---------- Motion ---------- */
+
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes float { 50% { transform: translateY(-10px); } }
+@keyframes sweep { from { transform: rotate(0); } to { transform: rotate(360deg); } }
+
+@utility animate-rise { animation: rise 0.5s cubic-bezier(0.22, 1, 0.36, 1) both; }
+@utility animate-float { animation: float 6s ease-in-out infinite; }
+@utility animate-sweep { animation: sweep 5s linear infinite; transform-origin: 100px 100px; }
+
+/* ---------- Typography helpers ---------- */
+
+@utility heading-gradient {
+  background: linear-gradient(92deg, #7dd3fc, #22d3ee 55%, #38bdf8);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@utility eyebrow {
+  display: inline-block;
+  border-radius: 9999px;
+  border: 1px solid rgb(34 211 238 / 0.25);
+  background: rgb(34 211 238 / 0.08);
+  padding: 0.25rem 0.9rem;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgb(103 232 249);
+}
+
+/* ---------- Scrollbar ---------- */
+
+* { scrollbar-width: thin; scrollbar-color: rgb(51 65 85) transparent; }
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: rgb(51 65 85); border-radius: 8px; }
+::-webkit-scrollbar-thumb:hover { background: rgb(71 85 105); }
+::-webkit-scrollbar-track { background: transparent; }
+
+/* ---------- Selection / focus ---------- */
+
+::selection { background: rgb(34 211 238 / 0.25); }
+
+:focus-visible { outline: 2px solid #22d3ee; outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}

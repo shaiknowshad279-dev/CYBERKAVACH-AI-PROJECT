@@ -1,0 +1,11 @@
+id,text,expected_levels,expected_category,description
+M01,"Hi Priya, are we still meeting for the project discussion at 5 pm?",Low,legitimate,Normal chat
+M02,482913 is your OTP for login. Do not share it with anyone.,Low,legitimate,Genuine OTP alert
+M03,Your Amazon order is out for delivery today.,Low,legitimate,Delivery update
+M04,I am calling from your bank. Share the OTP you just received immediately to stop the transaction.,Critical|High,otp_scam,OTP theft
+M05,"Congratulations! You have won Rs 25,00,000 in the lucky draw. Pay the processing fee to claim: http://kbc-claim.example.xyz/win",Critical,prize_scam,Fake prize
+M06,Dear customer your SBI account will be blocked today. Update your KYC immediately at http://sbi-kyc.example.top/a,Critical,banking_fraud,Banking fraud
+M07,You are under digital arrest. CBI officer will file a case. Do not tell your family and transfer money now.,Critical,impersonation_threat,Digital arrest
+M08,Part time job offer! Earn Rs 5000 daily by liking YouTube videos. Message us on Telegram.,Critical|High|Medium,job_investment_scam,Task scam
+M09,Your parcel is held due to incomplete address. Update within 12 hours at http://indiapost-update.example.top/x,Critical|High,delivery_scam,Parcel scam
+M10,Can you please send me the code for assignment 3?,Low|Medium,,Harmless request containing the word code
